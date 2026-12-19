@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal portfolio of Ehtesam Uddin — Naval Architecture and Marine Engineering student, engineering enthusiast and maker.">
+<meta name="theme-color" content="#090b10">
+<title>Ehtesam Uddin — Portfolio</title>
+<style>
+:root{--bg:#090b10;--panel:#11151d;--panel2:#171d27;--text:#edf2f7;--muted:#9aa7b7;--line:rgba(255,255,255,.11);--lime:#c6f36b;--cyan:#70e1dc;--radius:22px;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 10%,rgba(112,225,220,.09),transparent 34%),radial-gradient(ellipse at 90% 35%,rgba(198,243,107,.07),transparent 32%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+nav{position:fixed;z-index:20;top:14px;left:50%;transform:translateX(-50%);width:min(1080px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;padding:11px 15px 11px 20px;border:1px solid var(--line);border-radius:999px;background:rgba(9,11,16,.78);backdrop-filter:blur(18px)}
+.brand{font-weight:850;letter-spacing:-.06em}.brand span{color:var(--lime)}.navlinks{display:flex;gap:22px;font-size:12px;color:var(--muted)}.navlinks a:hover{color:var(--lime)}.nav-cta{padding:9px 14px;border-radius:999px;background:var(--lime);color:#10150a;font-weight:800;font-size:12px}
+section{padding:105px 0;scroll-margin-top:80px}.hero{min-height:100vh;display:flex;align-items:center;padding-top:130px;padding-bottom:70px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--lime);font-size:11px;text-transform:uppercase;letter-spacing:.18em;font-weight:800}.dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 15px var(--lime)}h1{font-size:clamp(52px,8vw,100px);line-height:.98;letter-spacing:-.075em;margin:22px 0}h1 em{font-style:normal;color:var(--lime)}.lead{max-width:590px;color:#b4bfcc;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:750;transition:.25s}.btn.primary{background:var(--lime);color:#10150a;border-color:var(--lime)}.btn:hover{transform:translateY(-3px);border-color:var(--lime)}.hero-note{margin-top:24px;color:var(--muted);font-size:12px}
+.visual{position:relative;min-height:475px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}.orbit{position:absolute;width:390px;height:390px;border:1px solid rgba(198,243,107,.22);border-radius:50%;animation:spin 32s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:10px;height:10px;background:var(--lime);border-radius:50%;top:45px;left:48px;box-shadow:0 0 22px var(--lime)}.orbit:after{top:auto;left:auto;right:18px;bottom:100px;background:var(--cyan);box-shadow:0 0 22px var(--cyan)}@keyframes spin{to{transform:rotate(360deg)}}.photo-frame{position:relative;width:min(310px,75vw);aspect-ratio:4/5;border-radius:150px 150px 28px 28px;overflow:hidden;border:1px solid rgba(255,255,255,.18);background:linear-gradient(145deg,#26343a,#121820 60%,#29351d);box-shadow:0 25px 90px rgba(0,0,0,.45)}.photo-frame img{width:100%;height:100%;object-fit:cover;object-position:top center;display:none}.photo-placeholder{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;color:#dce8e5}.photo-placeholder strong{font-size:18px}.photo-placeholder span{font-size:11px;color:#9eafa9;margin-top:8px}.photo-placeholder .camera{font-size:40px;margin-bottom:15px}.photo-switch{position:relative;z-index:2;display:inline-flex;gap:6px;padding:4px;border-radius:999px;border:1px solid var(--line);background:rgba(17,21,29,.88);backdrop-filter:blur(10px)}.photo-switch button{border:0;background:transparent;color:var(--muted);font-size:11px;font-weight:700;padding:6px 12px;border-radius:999px;cursor:pointer}.photo-switch button.active{background:var(--lime);color:#10150a}.float-tag{position:absolute;padding:10px 13px;border:1px solid var(--line);border-radius:13px;background:rgba(17,21,29,.9);backdrop-filter:blur(10px);font-size:11px;color:#dce6e9;box-shadow:0 12px 35px #0005}.tag-one{top:70px;right:-10px}.tag-two{bottom:55px;left:-15px}.tag-one b,.tag-two b{color:var(--lime)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.kicker{font-size:11px;color:var(--lime);font-weight:800;letter-spacing:.18em;text-transform:uppercase}.section-head h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.06em;line-height:1.05;margin:9px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:13px;margin:0}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}.about-card,.info-card,.project,.skill-card,.timeline-card,.contact-card{background:linear-gradient(145deg,rgba(23,29,39,.9),rgba(14,18,25,.88));border:1px solid var(--line);border-radius:var(--radius);padding:26px}.about-card{display:flex;flex-direction:column;justify-content:space-between;min-height:300px}.big-mark{font-size:64px;line-height:1;font-weight:900;letter-spacing:-.1em;color:var(--lime)}.about-card p{color:var(--muted);font-size:13px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:17px;border-radius:15px;background:rgba(255,255,255,.035)}.fact small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.12em}.fact strong{display:block;margin-top:6px;font-size:14px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{position:relative;overflow:hidden;min-height:230px;transition:.25s}.project:hover{transform:translateY(-5px);border-color:rgba(198,243,107,.45)}.project-top{display:flex;justify-content:space-between;color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.12em}.project h3{font-size:23px;letter-spacing:-.04em;margin:30px 0 8px}.project p{color:var(--muted);font-size:13px;max-width:470px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}.chip{font-size:10px;color:#c3d0d8;border:1px solid var(--line);border-radius:99px;padding:5px 9px}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card h3{font-size:16px;margin:0 0 15px}.skill-list{display:flex;flex-wrap:wrap;gap:8px}.skill-list span{font-size:11px;padding:8px 10px;background:rgba(255,255,255,.045);border-radius:9px;color:#c5d0d9}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:14px}.timeline-card{position:relative;padding-left:25px}.timeline-card:before{content:"";position:absolute;left:0;top:29px;width:3px;height:38px;background:var(--lime);border-radius:3px}.timeline-card small{color:var(--lime);font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:800}.timeline-card h3{margin:8px 0 5px;font-size:17px}.timeline-card p{margin:0;color:var(--muted);font-size:12px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-card h3{font-size:24px;letter-spacing:-.04em;margin:0 0 10px}.contact-card p{color:var(--muted);font-size:13px}.contact-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.contact-links a{font-size:12px;border-bottom:1px solid var(--lime);padding-bottom:3px}.email-placeholder{color:var(--lime);font-weight:700;word-break:break-word}
+footer{padding:25px 0 40px;color:var(--muted);font-size:11px;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:20px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.cursor-glow{position:fixed;pointer-events:none;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(198,243,107,.055),transparent 68%);transform:translate(-50%,-50%);z-index:-1}
+@media(max-width:760px){.navlinks{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding-top:125px}.visual{min-height:390px}.orbit{width:310px;height:310px}.section-head{display:block}.section-head p{margin-top:15px}.project-grid,.skills-grid,.timeline{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.float-tag.tag-one{right:0}.float-tag.tag-two{left:0}section{padding:78px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="glow"></div>
+<nav><a class="brand" href="#home">EU<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a></div><a class="nav-cta" href="#contact">Let's connect ↗</a></nav>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div class="reveal"><div class="eyebrow"><span class="dot"></span> Naval Architecture · Engineering · Making</div>
+<h1>Hi, I'm<br><em>Ehtesam.</em></h1>
+<p class="lead">I’m a Naval Architecture and Marine Engineering student at MIST, interested in turning engineering ideas into practical projects — from marine design to robotics and embedded systems.</p>
+<div class="hero-actions"><a class="btn primary" href="#projects">Explore my work <span>↘</span></a><a class="btn" href="#contact">Get in touch ↗</a></div>
+<div class="hero-note">Based in Dhaka, Bangladesh · Open to learning and collaboration</div></div>
+<div class="visual reveal"><div class="orbit"></div><div class="photo-frame"><img id="profilePhoto" alt="Portrait of Ehtesam Uddin"><div class="photo-placeholder" id="photoPlaceholder"><div class="camera">＋</div><strong>Your photo goes here</strong><span>Save your half shot as <b>profile.jpg.jpeg</b> and full shot as <b>profile-full.jpeg</b> in the same folder.</span></div></div><div class="photo-switch" role="group" aria-label="Switch profile photo"><button type="button" class="active" data-photo="profile.jpg.jpeg">Portrait</button><button type="button" data-photo="profile-full.jpeg">Full shot</button></div><div class="float-tag tag-one">CURRENTLY <b>STUDYING</b><br>Marine Engineering</div><div class="float-tag tag-two">BUILDING IDEAS <b>INTO</b><br>Real projects ↗</div></div>
+</div></section>
+
+<section id="about"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">01 / About</div><h2>A little about<br>what I do.</h2></div><p>Curiosity drives me to explore how things work — and how to make them work better.</p></div>
+<div class="about-grid"><div class="about-card reveal"><div class="big-mark">EU.</div><div><h3>Engineer in progress.</h3><p>Currently pursuing a BSc in Naval Architecture and Marine Engineering at the Military Institute of Science and Technology (MIST).</p></div></div>
+<div class="info-card reveal"><div class="facts"><div class="fact"><small>University</small><strong>MIST</strong></div><div class="fact"><small>Programme</small><strong>BSc in NAME</strong></div><div class="fact"><small>Batch</small><strong>NAME-13</strong></div><div class="fact"><small>Interests</small><strong>Marine · Robotics · Design</strong></div><div class="fact"><small>Previous education</small><strong>Milestone College</strong></div><div class="fact"><small>Focus</small><strong>Learn · Design · Build</strong></div></div></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">02 / Selected work</div><h2>Things I've<br>been building.</h2></div><p>A selection of engineering explorations, prototypes and design work. I’ll add project photos, documentation and repositories as they’re ready.</p></div>
+<div class="project-grid">
+<article class="project reveal"><div class="project-top"><span>01 — ROBOTICS</span><span>↗</span></div><h3>Magnetic Climbing Quadruped</h3><p>A quadruped robot concept using magnetic adhesion, servo-driven movement and an Arduino-based control system.</p><div class="chips"><span class="chip">Arduino Uno</span><span class="chip">PCA9685</span><span class="chip">HC-05 Bluetooth</span><span class="chip">Servo control</span></div></article>
+<article class="project reveal"><div class="project-top"><span>02 — AUTONOMY</span><span>↗</span></div><h3>GPS-enabled Quadcopter</h3><p>A multirotor build exploring flight control, GPS navigation, radio communication and calibration workflows.</p><div class="chips"><span class="chip">APM 2.8</span><span class="chip">Mission Planner</span><span class="chip">A2212 BLDC</span><span class="chip">GPS</span></div></article>
+<article class="project reveal"><div class="project-top"><span>03 — EMBEDDED SYSTEMS</span><span>↗</span></div><h3>Line Following Robot</h3><p>An Arduino-based mobile robot concept using reflectance sensors, a motor driver and PID-style control logic.</p><div class="chips"><span class="chip">Arduino</span><span class="chip">QTR-8A</span><span class="chip">L298N</span><span class="chip">PID</span></div></article>
+<article class="project reveal"><div class="project-top"><span>04 — MARINE DESIGN</span><span>↗</span></div><h3>Ship Design & 3D Modelling</h3><p>Academic exploration of hull geometry, hydrostatics, offsets and vessel modelling using marine design software.</p><div class="chips"><span class="chip">Maxsurf Modeler</span><span class="chip">AutoCAD</span><span class="chip">Rhino 8</span><span class="chip">Hydrostatics</span></div></article>
+<article class="project reveal"><div class="project-top"><span>05 — MARINE PROTOTYPING</span><span>↗</span></div><h3>RC Boat Concept</h3><p>A small remote-controlled boat concept focused on propulsion layout, motor selection and compact hull design.</p><div class="chips"><span class="chip">Marine systems</span><span class="chip">BLDC motors</span><span class="chip">Prototyping</span></div></article>
+</div></div></section>
+
+<section id="skills"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">03 / Toolkit</div><h2>Tools &<br>technical skills.</h2></div><p>Skills I use in coursework, design exploration and hands-on projects — with plenty more to learn.</p></div>
+<div class="skills-grid">
+<div class="skill-card reveal"><h3>Design & Engineering</h3><div class="skill-list"><span>SolidWorks</span><span>AutoCAD</span><span>Onshape</span><span>Maxsurf Modeler</span><span>Rhino 8</span></div></div>
+<div class="skill-card reveal"><h3>Programming & Electronics</h3><div class="skill-list"><span>C</span><span>C++</span><span>Arduino</span><span>Microcontrollers</span><span>Embedded systems</span></div></div>
+<div class="skill-card reveal"><h3>Professional</h3><div class="skill-list"><span>MS Word</span><span>Report writing</span><span>Technical documentation</span><span>Team collaboration</span></div></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">04 / Beyond academics</div><h2>Experience &<br>involvement.</h2></div><p>Learning through teamwork, student communities and opportunities beyond the classroom.</p></div>
+<div class="timeline">
+<div class="timeline-card reveal"><small>2025 — Present</small><h3>Military Institute of Science and Technology</h3><p>BSc student in Naval Architecture and Marine Engineering; serving as a section CR.</p></div>
+<div class="timeline-card reveal"><small>Current involvement</small><h3>Youth School for Social Entrepreneurs</h3><p>Internship involvement, including work connected to the Behind The Journey content initiative.</p></div>
+<div class="timeline-card reveal"><small>Student communities</small><h3>MIST Innovation Club & Readers Club</h3><p>General member, engaging with innovation, learning and student activities.</p></div>
+<div class="timeline-card reveal"><small>Earlier experience</small><h3>BNCC Cadet</h3><p>Cadet experience during 2023–2024, including participation in a training camp.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">05 / Contact</div><h2>Have an idea?<br>Let's talk.</h2></div><p>Interested in engineering, marine technology, student initiatives or collaborative projects? Feel free to reach out.</p></div>
+<div class="contact-grid"><div class="contact-card reveal"><h3>Let's connect.</h3><p>I'm always glad to connect with people who enjoy learning, building and sharing ideas.</p></div><div class="contact-card reveal"><div class="kicker">A NOTE</div><h3>Currently open to</h3><p>Meaningful conversations, learning opportunities, engineering collaborations and project-based experiences.</p><p class="email-placeholder">Dhaka, Bangladesh · 2026</p><div class="contact-links"><a href="https://www.linkedin.com/in/mohammad-ehtesam-uddin-ahmed-4027aa352?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.facebook.com/share/1NbiLykesF/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook ↗</a><a href="mailto:ehtesam3001@gmail.com">Email ↗</a></div></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Ehtesam Uddin</span><span>Designed with curiosity & a little bit of code.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const photo=document.getElementById('profilePhoto');
+const placeholder=document.getElementById('photoPlaceholder');
+const photoButtons=document.querySelectorAll('.photo-switch button');
+function loadPhoto(src){
+  photo.style.display='none';
+  placeholder.style.display='flex';
+  photo.onerror=()=>{photo.style.display='none';placeholder.style.display='flex'};
+  photo.onload=()=>{photo.style.display='block';placeholder.style.display='none'};
+  photo.src=src;
+}
+photoButtons.forEach(btn=>btn.addEventListener('click',()=>{
+  photoButtons.forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  loadPhoto(btn.dataset.photo);
+}));
+loadPhoto('profile.jpg.jpeg');
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const glow=document.getElementById('glow');
+window.addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
+document.querySelectorAll('[data-placeholder]').forEach(a=>a.addEventListener('click',e=>{if(a.getAttribute('href')==='#'||a.getAttribute('href').includes('example.com')){e.preventDefault();alert('Add your '+a.dataset.placeholder+' link in index.html before publishing.')}}));
+</script>
+</body>
+</html>
